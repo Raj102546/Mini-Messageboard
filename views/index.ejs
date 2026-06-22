@@ -1,0 +1,16 @@
+<html>
+    <title>Mini Message Board</title>
+    <body>
+        <ul>
+            <% messages.forEach((message, index) => {%>
+                <li>
+                    <%= message.user %>
+                    <%= message.text %>
+                    <%= message.added %>
+                    <a href="/messages/<%= index%>"><button>open</button></a>
+                </li>
+            <%})%>
+        </ul>
+        <a href="/new"><button>Add New Message</button></a>
+    </body>
+</html>
